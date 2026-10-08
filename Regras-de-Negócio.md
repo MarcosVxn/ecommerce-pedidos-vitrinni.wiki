@@ -1,5 +1,6 @@
 # Regras de Negócio
-![933fd79795eb9](https://github.com/user-attachments/assets/b78eb541-830d-483e-aa67-d2153e9ea25f.gif)
+
+![933fd79795eb9](https://github.com/user-attachments/assets/b78eb541-830d-483e-aa67-d2153e9ea25f)
 
 Esta página reúne as principais regras que definem o comportamento do
 sistema de pedidos e as condições que devem ser respeitadas durante
